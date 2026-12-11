@@ -7,3 +7,9 @@ if __name__ == "__main__":
     if argc == 1:
         print("No scores provided. Usage: python3",
               "ft_score_analytics.py <score1> <score2> ...")
+    else:
+        for arg in sys.argv[1:]:
+            try:
+                scores += [int(arg)]
+            except ValueError:
+                print(f"Invalid parameter: '{arg}'")
