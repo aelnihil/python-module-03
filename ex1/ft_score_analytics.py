@@ -13,3 +13,7 @@ if __name__ == "__main__":
                 scores += [int(arg)]
             except ValueError:
                 print(f"Invalid parameter: '{arg}'")
+        if (len(scores)):
+            print(f"Scores processed: {scores}")
+            print(f"Total players: {len(scores)}")
+            print(f"Total score: {sum(scores)}")
