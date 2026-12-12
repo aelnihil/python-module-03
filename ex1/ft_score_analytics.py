@@ -21,3 +21,6 @@ if __name__ == "__main__":
             print(f"High score: {max(scores)}")
             print(f"Low score: {min(scores)}")
             print(f"Score range: {max(scores) - min(scores)}")
+        else:
+            print("No scores provided. Usage: "
+                  "python3 ft_score_analytics.py <score1> <score2> ...")
