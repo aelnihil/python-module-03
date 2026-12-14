@@ -16,3 +16,12 @@ ACHIEVEMENTS: list[str] = [
     "Boss Slayer",
     "Hidden Path Finder",
 ]
+
+
+def gen_player_achievements() -> set[str]:
+    return set(
+        random.sample(
+            ACHIEVEMENTS,
+            random.randint(1, len(ACHIEVEMENTS))
+        )
+    )
