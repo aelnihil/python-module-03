@@ -25,3 +25,12 @@ def gen_player_achievements() -> set[str]:
             random.randint(1, len(ACHIEVEMENTS))
         )
     )
+
+
+if __name__ == "__main__":
+    print("=== Achievement Tracker System ===\n")
+
+    alice: set[str] = gen_player_achievements()
+    bob: set[str] = gen_player_achievements()
+    charlie: set[str] = gen_player_achievements()
+    dylan: set[str] = gen_player_achievements()
