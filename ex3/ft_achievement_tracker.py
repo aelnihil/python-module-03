@@ -39,3 +39,11 @@ if __name__ == "__main__":
     print(f"Player Bob: {bob}")
     print(f"Player Charlie: {charlie}")
     print(f"Player Dylan: {dylan}\n")
+
+    print(f"All distinct achievements: {alice.union(bob, charlie, dylan)}")
+    print()
+
+    print(
+        f"Common achievements: "
+        f"{alice.intersection(bob, charlie, dylan)}\n"
+    )
