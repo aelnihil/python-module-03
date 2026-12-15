@@ -34,3 +34,8 @@ if __name__ == "__main__":
     bob: set[str] = gen_player_achievements()
     charlie: set[str] = gen_player_achievements()
     dylan: set[str] = gen_player_achievements()
+
+    print(f"Player Alice: {alice}")
+    print(f"Player Bob: {bob}")
+    print(f"Player Charlie: {charlie}")
+    print(f"Player Dylan: {dylan}\n")
