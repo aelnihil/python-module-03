@@ -47,3 +47,9 @@ if __name__ == "__main__":
         f"Common achievements: "
         f"{alice.intersection(bob, charlie, dylan)}\n"
     )
+
+    print(f"Only Alice has: {alice.difference(bob, charlie, dylan)}")
+    print(f"Only Bob has: {bob.difference(alice, charlie, dylan)}")
+    print(f"Only Charlie has: {charlie.difference(alice, bob, dylan)}")
+    print(f"Only Dylan has: {dylan.difference(alice, bob, charlie)}")
+    print()
