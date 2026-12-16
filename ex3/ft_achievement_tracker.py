@@ -53,3 +53,10 @@ if __name__ == "__main__":
     print(f"Only Charlie has: {charlie.difference(alice, bob, dylan)}")
     print(f"Only Dylan has: {dylan.difference(alice, bob, charlie)}")
     print()
+
+    all_achievements: set[str] = set(ACHIEVEMENTS)
+
+    print(f"Alice is missing: {all_achievements.difference(alice)}")
+    print(f"Bob is missing: {all_achievements.difference(bob)}")
+    print(f"Charlie is missing: {all_achievements.difference(charlie)}")
+    print(f"Dylan is missing: {all_achievements.difference(dylan)}")
