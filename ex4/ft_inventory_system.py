@@ -4,3 +4,12 @@ import sys
 if __name__ == "__main__":
     print("=== Inventory System Analysis ===")
     inventory: dict[str, int] = dict()
+    for item in sys.argv[1:]:
+        parts: list[str] = item.split(":")
+        if len(parts) != 2 or parts[0] == "":
+            print(f"Error - invalid parameter '{item}'")
+            continue
+        key, value = parts
+        if key in inventory:
+            print(f"Redundant item '{key}' - discarding")
+            continue
