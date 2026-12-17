@@ -13,3 +13,8 @@ if __name__ == "__main__":
         if key in inventory:
             print(f"Redundant item '{key}' - discarding")
             continue
+        try:
+            quantity: int = int(value)
+        except ValueError as e:
+            print(f"Quantity error for '{key}': {e}")
+            continue
