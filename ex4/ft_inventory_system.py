@@ -18,3 +18,7 @@ if __name__ == "__main__":
         except ValueError as e:
             print(f"Quantity error for '{key}': {e}")
             continue
+        if quantity < 0:
+            print(f"Quantity error for '{key}': cannot be negative")
+            continue
+        inventory.update({key: quantity})
