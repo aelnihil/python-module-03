@@ -22,3 +22,8 @@ if __name__ == "__main__":
             print(f"Quantity error for '{key}': cannot be negative")
             continue
         inventory.update({key: quantity})
+
+    print(f"Got inventory: {inventory}")
+    print(f"Item list: {list(inventory.keys())}")
+    count: int = sum(inventory.values())
+    print(f"Total quantity of the {len(inventory)} items: {count}")
