@@ -42,3 +42,8 @@ if __name__ == "__main__":
                 least = name
         print(f"Item most abundant: {most} with quantity {inventory[most]}")
         print(f"Item least abundant: {least} with quantity {inventory[least]}")
+    new_item: str = "magic_item"
+    while new_item in inventory:
+        new_item += "_new"
+    inventory.update({new_item: 1})
+    print(f"Updated inventory: {inventory}")
