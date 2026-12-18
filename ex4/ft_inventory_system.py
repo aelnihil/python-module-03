@@ -32,3 +32,13 @@ if __name__ == "__main__":
         if count > 0:
             percent = round(inventory[name] / count * 100, 1)
         print(f"Item {name} represents {percent}%")
+    if (len(inventory)):
+        most: str = list(inventory.keys())[0]
+        least: str = most
+        for name in inventory.keys():
+            if inventory[name] > inventory[most]:
+                most = name
+            if inventory[name] < inventory[least]:
+                least = name
+        print(f"Item most abundant: {most} with quantity {inventory[most]}")
+        print(f"Item least abundant: {least} with quantity {inventory[least]}")
