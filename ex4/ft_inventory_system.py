@@ -27,3 +27,8 @@ if __name__ == "__main__":
     print(f"Item list: {list(inventory.keys())}")
     count: int = sum(inventory.values())
     print(f"Total quantity of the {len(inventory)} items: {count}")
+    for name in inventory.keys():
+        percent: float = 0.0
+        if count > 0:
+            percent = round(inventory[name] / count * 100, 1)
+        print(f"Item {name} represents {percent}%")
