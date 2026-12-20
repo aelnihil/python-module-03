@@ -31,3 +31,6 @@ if __name__ == "__main__":
     for i in range(1000):
         name, action = next(stream)
         print(f"Event {i}: Player {name} did action {action}")
+
+    for i in range(10):
+        ten_tuples += [next(stream)]
