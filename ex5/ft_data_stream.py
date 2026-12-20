@@ -22,3 +22,12 @@ def consume_event(
         tup: tuple[str, str] = events[num]
         del events[num]
         yield tup
+
+
+if __name__ == "__main__":
+    print("=== Game Data Stream Processor ===")
+    ten_tuples: list[tuple[str, str]] = []
+    stream: typing.Generator[tuple[str, str], None, None] = gen_event()
+    for i in range(1000):
+        name, action = next(stream)
+        print(f"Event {i}: Player {name} did action {action}")
