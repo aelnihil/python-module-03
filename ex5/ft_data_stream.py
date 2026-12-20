@@ -34,3 +34,11 @@ if __name__ == "__main__":
 
     for i in range(10):
         ten_tuples += [next(stream)]
+
+    print(f"Built list of 10 events: {ten_tuples}")
+    gen: typing.Generator[tuple[str, str], None, None] = consume_event(
+        ten_tuples
+    )
+    for event in gen:
+        print(f"Got event from list: {event}")
+        print(f"Remains in list: {ten_tuples}")
