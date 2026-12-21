@@ -8,3 +8,5 @@ if __name__ == "__main__":
         "Gregory", "john", "kevin", "Liam"
     ]
     print(f"Initial list of players: {players}")
+    players_capitalize: list[str] = [player.capitalize() for player in players]
+    print(f"New list with all names capitalized: {players_capitalize}")
