@@ -21,3 +21,6 @@ if __name__ == "__main__":
         for player in players_capitalize
     }
     print(f"Score dict: {score_dict}")
+    score_sum: int = sum(score_dict.values())
+    average: float = round(score_sum / len(score_dict), 2)
+    print(f"Score average is {average}")
