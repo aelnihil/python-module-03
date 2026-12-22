@@ -16,3 +16,8 @@ if __name__ == "__main__":
     ]
     print(f"New list of capitalized names only: {players_capitalized}",
           end="\n\n")
+    score_dict: dict[str, int] = {
+        player: random.randint(0, 1000)
+        for player in players_capitalize
+    }
+    print(f"Score dict: {score_dict}")
