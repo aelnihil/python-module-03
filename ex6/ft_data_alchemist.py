@@ -24,3 +24,9 @@ if __name__ == "__main__":
     score_sum: int = sum(score_dict.values())
     average: float = round(score_sum / len(score_dict), 2)
     print(f"Score average is {average}")
+    high_score: dict[str, int] = {
+        player: score
+        for player, score in score_dict.items()
+        if score > average
+    }
+    print(f"High scores: {high_score}")
